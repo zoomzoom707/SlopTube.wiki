@@ -1,9 +1,9 @@
 Questions that I'm asking myself about this project:
 
 
-1. Will the number of blocked slop channels exceed the limit of browser extension to handle them? If you block 10,000 channels on Youtube, will YT, the browser or the extension no longer function correctly?
+1. Will the number of blocked slop channels exceed the limit of the browser, extension or Youtube to handle correctly?
 
-2. List topics can be like Venn diagrams that overlap each other. If you have a list for science-fiction and a list for military related channels, where does a channel go that has content of both?
+2. List topics can be like Venn diagrams that overlap each other. If you have a list for science-fiction and another list for military, where does a channel go that has content of both?
 
 3. I've seen some channels that appear at first glance to be AI content, but I believe are legitimate. Here is an example:
 https://www.youtube.com/@Horsepower-717/videos
