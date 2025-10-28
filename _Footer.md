@@ -1,1 +1,1 @@
-These currently function as notes to myself.
+This is a footer.
