@@ -13,3 +13,5 @@ The AI voice initially suggests AI slop but the channel has been producing consi
 4. Eventually channels will become abandoned or deleted. Should they be pruned from the lists?
 
 5. There are also slop news channels. How do you deal with those without stepping into the cultural/political muck of fake news, bias, etc. Is it worth the effort?
+
+6. Is this a Sisyphean effort? Will slop channels be created faster than even a small team can manually blacklist them?
