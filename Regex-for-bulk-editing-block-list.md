@@ -10,6 +10,6 @@ UC8BgBXEg-p3FgOIDIxQP7Rg
 
 Use find and replace to replace " Blocked by context menu (" to delete the text before the channel name. To delete the text after, use the following regex.
 
-\S \S\d\d\S\d\d\S\d\d\d\d\S \d\S\d\d\S\d\d \w\w\S
+\S \S\d\d\S\d\d\S\d\d\d\d\S \d\S\W\d\d\W\d\d \w\w\S
 
 This will allow you to bulk edit all the blocked channels in two actions.
