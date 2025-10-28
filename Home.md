@@ -1,1 +1,1 @@
-Welcome to the SlopTube wiki!
+For the moment, this wiki functions as notes to myself.
